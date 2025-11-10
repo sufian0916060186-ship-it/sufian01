@@ -1,0 +1,22 @@
+#container {
+  position: relative; /* يجعل الحاوية مرجعًا لموضع الصور الداخلية */
+  width: 300px; /* مثال: حجم الحاوية */
+  height: 300px; /* مثال: حجم الحاوية */
+}
+
+#bottom-image {
+     background-image: url('C:\Users\asus\Desktop\MAD\amg\qatar.PNG');
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%; /* لجعلها تملأ الحاوية */
+  height: 50%;
+}
+
+#top-image {
+  position: absolute;
+  top: 50px; /* مثال: مثال لإزاحة الصورة للأعلى */
+  left: 50px; /* مثال: مثال لإزاحة الصورة لليسار */
+  width: 50px; /* مثال: حجم أصغر */
+  height: 50px;
+}

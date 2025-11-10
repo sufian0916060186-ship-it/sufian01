@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>امكان الراك في قطر </title>
+<style>
+  #myList {
+    display: none; /* إخفاء القائمة افتراضيًا */
+  }
+</style>
+</head>
+<body>
+    <div class="container">
+    <div id="bottom-image">
+  <img src="C:\Users\asus\Desktop\HOM\qatar.png" alt="الصورة الأساسية" class="bottom-image">
+  
+
+<img id="myImage" src="C:\Users\asus\Desktop\HOM\02.jpg"width="100px"  style="position: absolute; top: 200px; left: 400px; alt="انقر هنا لعرض القائمة" onclick="toggleList()">
+<h1>
+<ul id="myList">
+  <h1><li>5 Routes </li></h1>
+  <h1><li>9 Switchs</li></h1>
+  <h1><li>1 firewall </li></h1>
+  <h1><li>2 Rectifiers </li></h1>
+</ul>
+</h1>
+
+<script>
+function toggleList() {
+  var list = document.getElementById("myList");
+  if (list.style.display === "none") {
+    list.style.display = "block"; // عرض القائمة
+  } else {
+    list.style.display = "none"; // إخفاء القائمة
+  }
+}
+</script>
+
+</body>
+</html>
